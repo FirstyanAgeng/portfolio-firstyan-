@@ -9,20 +9,78 @@ import trijayaThumb from "./assets/trijaya .png";
 const NAV_LINKS = ["About", "Skills", "Experience", "Portfolio", "Education"];
 
 const SKILLS = {
-  Frontend: ["React.js", "Next.js"],
-  Backend: ["Laravel", "GraphQL", "REST APIs"],
-  "Data & DevOps": ["PostgreSQL", "MySQL", "Docker", "AWS", "CI/CD"],
+  "Frontend & Apps": [
+    "React.js",
+    "Vue",
+    "Nuxt.js",
+    "Next.js",
+    "TypeScript",
+    "JavaScript (ES6+)",
+    "React Native",
+    "Flutter",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "Ant Design",
+    "HTML5/CSS3",
+  ],
+  "Backend & APIs": [
+    "Node.js",
+    "Express.js",
+    "Golang",
+    "Rust",
+    "REST APIs",
+    "GraphQL",
+    "RBAC",
+    "Django",
+    "Laravel",
+  ],
+  "AI & Integrations": [
+    "Gemini AI Integration",
+    "LLM Prompt & Workflow Engineering",
+    "AI-Assisted Development (Cursor, Claude Code)",
+    "Tilaka.id e-Meterai API",
+  ],
+  "Database & Cloud": [
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "Google Cloud Platform (GCP)",
+    "AWS",
+    "Docker",
+    "Git",
+    "CI/CD",
+    "Jest",
+    "Figma",
+  ],
 };
 
 const EXPERIENCES = [
   {
+    company: "Lezza.id",
+    role: "Full Stack Developer",
+    period: "Aug 2026 – Oct 2026",
+    points: [
+      "Led the end-to-end UI/UX revamp of the corporate web platform, translating Figma prototypes into responsive, SEO-optimized Next.js and TypeScript applications.",
+      "Enhanced the internal Distribution Management System (DMS / ERP) across Next.js frontend interfaces and Golang backend microservices, streamlining REST API supply chain workflows.",
+    ],
+  },
+  {
+    company: "Vylera Labs (Google-backed AI Startup)",
+    role: "Full Stack Developer",
+    period: "May 2026 – Aug 2026",
+    points: [
+      "Architected Vylera Talent AI HRIS end-to-end using Next.js, TypeScript, Gemini AI, and GCP, delivering AI-assisted HR workflows, automated attendance tracking, and granular RBAC across four roles.",
+      "Maintained and enhanced Signaja (digital signature & e-Meterai platform integrated with Tilaka.id) and JHL Collections (jhlcollections.com) hotel booking platform and CMS portal on GCP.",
+    ],
+  },
+  {
     company: "PT Satu Visi Raya",
-    role: "Senior Full Stack Engineer",
+    role: "Software Engineer",
     period: "Jun 2025 – Feb 2026",
     points: [
-      "Took on product and delivery leadership during a CEO transition, rebuilt the engineering team from scratch, and brought in trusted former collaborators to restore execution.",
-      "Led delivery of Trijaya Tissue and Airos landing pages plus Pamindo ERP, translating business needs into launch-ready web and ERP products.",
-      "Built Laravel, React.js, Next.js, and PostgreSQL solutions for inventory, procurement, operations, and reporting workflows while setting development standards for the new team.",
+      "Engineered enterprise ERP platforms including MBGPro (Makan Bergizi Gratis) and ERP Kita (multi-tenant SaaS) using React.js, Next.js, TypeScript, Express.js, and PostgreSQL with Jest test coverage.",
+      "Built commercial web applications (Airos.id, Trijaya Tissue, Mr Ready) and delivered a full-stack Point of Sale (POS) system with billing and payment workflows for BAW Games.",
     ],
   },
   {
@@ -30,50 +88,76 @@ const EXPERIENCES = [
     role: "Frontend Developer",
     period: "Feb 2024 – May 2025",
     points: [
-      "Contributed to iPusnas, Indonesia's national digital library serving 2M+ users, by developing scalable React.js and Next.js features for a high-traffic public platform.",
-      "Improved performance and accessibility for low-bandwidth users and integrated frontend services with GraphQL and Golang-based APIs.",
-      "Collaborated with product, backend, and design teams in Agile delivery cycles to ship production-ready enhancements.",
+      "Built and maintained core web features for iPusnas (2M+ active users) using React.js, Next.js, and TypeScript, improving load performance by 20–30% via GraphQL optimization and low-bandwidth caching.",
+      "Collaborated on backend migration from Node.js (Express.js) to Golang, refactoring frontend API layers to sustain high availability under heavy concurrent traffic.",
     ],
   },
   {
     company: "Educourse.id",
-    role: "Full Stack Engineer Intern",
+    role: "Full Stack Developer",
     period: "Aug 2023 – Jan 2024",
     points: [
-      "Worked within Maleo Teknologi's IT team on a STEM-focused education platform, building the LMS dashboard and key Educourse.id application features.",
-      "Developed discussion, activity tracking, and CMS modules, and supported frontend and API integration for the Educourse.id release on Google Play.",
+      "Built Educourse.id LMS and CMS web platforms using React.js, Next.js, TypeScript, and Django, delivering responsive course workflows and admin content management.",
+      "Developed an internal GPS-based employee attendance system alongside cross-platform mobile apps in Flutter and React Native (Sevilla Digital Apps residential & IPL billing platform).",
     ],
   },
   {
-    company: "Infinite Learning (Kampus Merdeka MSIB Program)",
-    role: "Web Development Intern",
+    company: "Infinite Learning",
+    role: "Full Stack Developer",
     period: "Sep 2022 – Jan 2023",
     points: [
-      "Built full stack web application features using React.js, Node.js, and REST APIs in a collaborative internship program.",
-      "Developed a Hospital Management System prototype using Git-based collaboration, code review, and team-based delivery.",
+      "Developed React.js and TypeScript frontend modules for community and healthcare web prototypes integrated with Node.js (Express.js) REST APIs.",
+      "Containerized backend services with Docker, implemented Redis caching for faster API responses, and collaborated via structured Git code review workflows.",
     ],
   },
 ];
 
 const CERTS = [
-  "Certified Web Development – Infinite Learning (MSIB Program), 2023",
   "Full Stack Engineer Certification – Educourse, 2024",
+  "Certified Web Development – Infinite Learning, 2023",
 ];
 
 const PROJECTS = [
   {
-    title: "ERPKita — Integrated ERP Platform",
+    title: "Lezza.id — Corporate Web Revamp & DMS / ERP",
+    category: "Corporate Web & Supply Chain ERP",
+    tags: ["Next.js", "TypeScript", "Golang", "REST APIs", "Figma"],
+    link: null,
+    thumbnail: null,
+    description:
+      "Revamp UI/UX end-to-end untuk platform web korporat dari prototipe Figma menjadi aplikasi Next.js dan TypeScript yang responsif serta SEO-optimized, sekaligus pengembangan Distribution Management System (DMS / ERP) internal lintas frontend Next.js dan microservices Golang.",
+  },
+  {
+    title: "Vylera Talent AI — HRIS Platform",
+    category: "AI-Assisted HRIS • Vylera Labs",
+    tags: ["Next.js", "TypeScript", "Gemini AI", "GCP", "RBAC"],
+    link: null,
+    thumbnail: null,
+    description:
+      "Arsitektur end-to-end platform HRIS berbasis AI menggunakan Next.js, TypeScript, Gemini AI, dan GCP dengan alur kerja HR berbantuan AI, pelacakan absensi otomatis, serta kontrol akses granular (RBAC) untuk empat peran pengguna.",
+  },
+  {
+    title: "Signaja & JHL Collections — Digital Signature & Booking CMS",
+    category: "e-Meterai & Hospitality • Vylera Labs",
+    tags: ["Next.js", "GCP", "Tilaka.id e-Meterai", "CMS"],
+    link: "https://jhlcollections.com",
+    thumbnail: null,
+    description:
+      "Pemeliharaan dan pengembangan platform tanda tangan digital serta e-Meterai Signaja yang terintegrasi dengan Tilaka.id, serta platform pemesanan hotel dan portal CMS JHL Collections di Google Cloud Platform (GCP).",
+  },
+  {
+    title: "ERPKita — Integrated Multi-Tenant ERP Platform",
     link: "https://erpkita.vercel.app",
     thumbnail: erpkitaThumb,
     description:
-      "Platform ERP terintegrasi untuk transformasi digital perusahaan Indonesia dengan 12+ modul (Finance, HR & Payroll, Production, Inventory, CRM, Procurement, Analytics, dan lainnya), real-time dashboard, workflow automation, FAQ/help center, serta dukungan implementasi cepat 3-4 bulan dan support lokal 24/7.",
+      "Platform ERP multi-tenant SaaS terintegrasi dengan React.js, Next.js, TypeScript, Express.js, dan PostgreSQL (dilengkapi Jest test coverage) untuk 12+ modul (Finance, HR & Payroll, Production, Inventory, CRM, Procurement, Analytics) beserta real-time dashboard dan workflow automation.",
   },
   {
-    title: "MBG ERP System",
+    title: "MBGPro — Makan Bergizi Gratis ERP System",
     link: "https://gizihub.vercel.app",
     thumbnail: gizihubThumb,
     description:
-      "Enterprise Resource Planning (ERP) system untuk mendukung pengelolaan operasional dan data pada sektor layanan gizi, dengan fitur dashboard monitoring, manajemen data, serta modul administratif agar proses operasional lebih terstruktur dan efisien.",
+      "Platform Enterprise Resource Planning (ERP) untuk mendukung pengelolaan operasional dan data program Makan Bergizi Gratis menggunakan React.js, Next.js, TypeScript, Express.js, dan PostgreSQL dengan fitur dashboard monitoring dan modul administratif terstruktur.",
   },
   {
     title: "Trijaya Tissue — Corporate Landing Page",
@@ -90,18 +174,18 @@ const PROJECTS = [
       "Landing page untuk memperkenalkan produk dan layanan Airos kepada calon pelanggan secara efektif, dengan tampilan responsif, user experience yang baik, dan penyampaian informasi produk yang ringkas.",
   },
   {
-    title: "Educourse.id — Education Platform Landing Page",
+    title: "Educourse.id — LMS, CMS & Education Platform",
     link: "https://educourse.id",
     thumbnail: educourseThumb,
     description:
-      "Website landing page platform edukasi digital yang dirancang dengan pendekatan modern UI/UX untuk meningkatkan engagement sekaligus memudahkan pengunjung memahami value produk.",
+      "Platform edukasi digital LMS dan CMS yang dibangun dengan React.js, Next.js, TypeScript, dan Django untuk manajemen konten admin, alur pembelajaran interaktif, serta peningkatan engagement pengguna.",
   },
   {
-    title: "iPusnas iLibrary — Digital Library System",
+    title: "iPusnas iLibrary — National Digital Library System",
     link: "https://ipusnas2.perpusnas.go.id",
     thumbnail: ipusnasThumb,
     description:
-      "Platform perpustakaan digital milik Perpustakaan Nasional Republik Indonesia yang memungkinkan pengguna mengakses koleksi buku digital, melakukan peminjaman, dan mendukung peningkatan akses literasi digital secara luas.",
+      "Platform perpustakaan digital milik Perpustakaan Nasional Republik Indonesia (2M+ pengguna aktif) yang dikembangkan menggunakan React.js, Next.js, TypeScript, dan GraphQL dengan optimasi performa 20–30% serta caching untuk jaringan berkecepatan rendah.",
   },
 ];
 
@@ -143,7 +227,7 @@ function Hero() {
       <div className="max-w-5xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
         <div>
           <p className="text-indigo-400 font-mono text-sm mb-3 tracking-widest uppercase">
-            Available for work
+            Full Stack Software Engineer (Frontend-Focused)
           </p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-4">
             Firstyan Ageng
@@ -151,9 +235,11 @@ function Hero() {
             <span className="text-indigo-400">Maulana</span>
           </h1>
           <p className="text-gray-400 text-lg mb-8 leading-relaxed">
-            Senior Full Stack Engineer with 3+ years of experience building ERP
-            systems, LMS platforms, and large-scale web applications across
-            supply chain, manufacturing, digital library, and STEM education.
+            Frontend-focused Full Stack Software Engineer with 4 years of
+            experience building scalable web and cross-platform apps, SaaS,
+            ERP/HRIS systems, and national platforms like iPusnas (2M+ users).
+            Skilled in React.js, Next.js, TypeScript, React Native/Flutter,
+            Node.js, Golang, PostgreSQL, and practical Gemini AI integration.
           </p>
           <div className="flex flex-wrap gap-3 mb-8">
             <a
@@ -189,10 +275,10 @@ function Hero() {
         {/* Stats card */}
         <div className="grid grid-cols-2 gap-4">
           {[
-            { value: "3+", label: "Years Experience" },
+            { value: "4", label: "Years Experience" },
             { value: "2M+", label: "Users Impacted" },
-            { value: "ERP", label: "Systems Built" },
-            { value: "LMS", label: "Platforms Shipped" },
+            { value: "ERP/HRIS", label: "Systems Built" },
+            { value: "AI & SaaS", label: "Platforms Shipped" },
           ].map(({ value, label }) => (
             <div
               key={label}
@@ -215,7 +301,7 @@ function Skills() {
     <section id="skills" className="bg-gray-900 py-24">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Technical Skills" />
-        <div className="grid sm:grid-cols-3 gap-6 mt-12">
+        <div className="grid sm:grid-cols-2 gap-6 mt-12">
           {Object.entries(SKILLS).map(([category, items]) => (
             <div
               key={category}
@@ -302,11 +388,29 @@ function Portfolio() {
               className="group bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 hover:-translate-y-1 transition-all duration-300"
             >
               <div className="overflow-hidden rounded-xl border border-gray-800">
-                <img
-                  src={project.thumbnail}
-                  alt={`${project.title} thumbnail`}
-                  className="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-105"
-                />
+                {project.thumbnail ? (
+                  <img
+                    src={project.thumbnail}
+                    alt={`${project.title} thumbnail`}
+                    className="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="w-full h-44 bg-gradient-to-br from-indigo-950/80 via-gray-900 to-gray-950 p-5 flex flex-col justify-between transition-transform duration-500 group-hover:scale-[1.02]">
+                    <span className="text-indigo-400 font-mono text-xs uppercase tracking-widest">
+                      {project.category}
+                    </span>
+                    <div className="flex flex-wrap gap-2">
+                      {project.tags?.map((tag) => (
+                        <span
+                          key={tag}
+                          className="bg-gray-800/90 border border-gray-700 text-gray-300 text-xs px-2.5 py-1 rounded-full"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
               <h3 className="mt-4 text-white font-bold text-lg leading-snug">
                 {project.title}
@@ -338,23 +442,23 @@ function Portfolio() {
 
 function Education() {
   return (
-    <section id="education" className="bg-gray-900 py-24">
+    <section id="education" className="bg-gray-950 py-24">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Education & Certifications" />
         <div className="mt-12 grid sm:grid-cols-2 gap-6">
-          <div className="bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
+          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
             <p className="text-indigo-400 font-mono text-xs uppercase tracking-widest mb-2">
               Degree
             </p>
             <h3 className="text-white font-bold text-lg mb-1">
-              Bachelor of Informatics
+              Bachelor&apos;s Degree in Informatics (S.Kom.)
             </h3>
             <p className="text-gray-400 text-sm">
               Universitas Amikom Purwokerto
             </p>
             <p className="text-gray-600 text-xs mt-1 font-mono">2020 – 2025</p>
           </div>
-          <div className="bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
+          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
             <p className="text-indigo-400 font-mono text-xs uppercase tracking-widest mb-3">
               Certifications
             </p>
