@@ -5,6 +5,7 @@ import erpkitaThumb from "./assets/erpkita .png";
 import gizihubThumb from "./assets/gizihub.png";
 import ipusnasThumb from "./assets/ipusnas.png";
 import jhlThumb from "./assets/jhl.png";
+import lezzaThumb from "./assets/lezza.id.png";
 import talentThumb from "./assets/talent.png";
 import trijayaThumb from "./assets/trijaya .png";
 
@@ -121,69 +122,67 @@ const CERTS = [
 
 const PROJECTS = [
   {
-    title: "Lezza.id — Corporate Web Revamp & DMS / ERP",
-    category: "Corporate Web & Supply Chain ERP",
-    tags: ["Next.js", "TypeScript", "Golang", "REST APIs", "Figma"],
-    link: null,
-    thumbnail: null,
+    title: "Lezza.id — Corporate Web & DMS/ERP",
+    link: "https://lezza.id",
+    thumbnail: lezzaThumb,
     description:
-      "Revamp UI/UX end-to-end untuk platform web korporat dari prototipe Figma menjadi aplikasi Next.js dan TypeScript yang responsif serta SEO-optimized, sekaligus pengembangan Distribution Management System (DMS / ERP) internal lintas frontend Next.js dan microservices Golang.",
+      "Revamp UI/UX end-to-end platform korporat dengan Next.js & TypeScript serta pengembangan sistem DMS/ERP internal berbasis Golang.",
   },
   {
     title: "Vylera Talent AI — HRIS Platform",
     link: null,
     thumbnail: talentThumb,
     description:
-      "Arsitektur end-to-end platform HRIS berbasis AI menggunakan Next.js, TypeScript, Gemini AI, dan GCP dengan alur kerja HR berbantuan AI, pelacakan absensi otomatis, serta kontrol akses granular (RBAC) untuk empat peran pengguna.",
+      "Platform HRIS berbasis Gemini AI di GCP dengan alur kerja HR otomatis, pelacakan absensi, dan kontrol akses RBAC empat peran.",
   },
   {
-    title: "JHL Collection — Hotel Booking & CMS Platform",
+    title: "JHL Collection — Booking & CMS",
     link: "https://jhlcollections.com",
     thumbnail: jhlThumb,
     description:
-      "Pemeliharaan dan pengembangan platform pemesanan hotel serta portal CMS JHL Collection di Google Cloud Platform (GCP) untuk menghadirkan pengalaman booking yang responsif dan manajemen konten yang terstruktur.",
+      "Pengembangan platform pemesanan hotel dan portal CMS JHL Collection di Google Cloud Platform (GCP) dengan UI responsif.",
   },
   {
-    title: "ERPKita — Integrated Multi-Tenant ERP Platform",
+    title: "ERPKita — Multi-Tenant ERP SaaS",
     link: "https://erpkita.vercel.app",
     thumbnail: erpkitaThumb,
     description:
-      "Platform ERP multi-tenant SaaS terintegrasi dengan React.js, Next.js, TypeScript, Express.js, dan PostgreSQL (dilengkapi Jest test coverage) untuk 12+ modul (Finance, HR & Payroll, Production, Inventory, CRM, Procurement, Analytics) beserta real-time dashboard dan workflow automation.",
+      "Platform ERP SaaS dengan 12+ modul bisnis, real-time dashboard, dan workflow automation berbasis React, Next.js, Express, & PostgreSQL.",
   },
   {
-    title: "MBGPro — Makan Bergizi Gratis ERP System",
+    title: "MBGPro — Makan Bergizi Gratis ERP",
     link: "https://gizihub.vercel.app",
     thumbnail: gizihubThumb,
     description:
-      "Platform Enterprise Resource Planning (ERP) untuk mendukung pengelolaan operasional dan data program Makan Bergizi Gratis menggunakan React.js, Next.js, TypeScript, Express.js, dan PostgreSQL dengan fitur dashboard monitoring dan modul administratif terstruktur.",
+      "Sistem ERP untuk manajemen operasional dan monitoring data program Makan Bergizi Gratis dengan Next.js, Express.js, dan PostgreSQL.",
   },
   {
-    title: "Trijaya Tissue — Corporate Landing Page",
+    title: "Trijaya Tissue — Corporate Web",
     link: "https://trijayatissue.com",
     thumbnail: trijayaThumb,
     description:
-      "Website landing page perusahaan untuk memperkuat kehadiran digital brand Trijaya Tissue dengan desain modern, struktur informasi yang jelas, serta penyajian profil perusahaan dan produk secara profesional.",
+      "Website korporat modern untuk memperkuat branding digital Trijaya Tissue melalui profil perusahaan dan katalog produk.",
   },
   {
     title: "Airos.id — Product Landing Page",
     link: "https://airos.id",
     thumbnail: airosThumb,
     description:
-      "Landing page untuk memperkenalkan produk dan layanan Airos kepada calon pelanggan secara efektif, dengan tampilan responsif, user experience yang baik, dan penyampaian informasi produk yang ringkas.",
+      "Landing page produk yang responsif dan ringkas untuk memperkenalkan layanan Airos kepada calon pelanggan secara efektif.",
   },
   {
-    title: "Educourse.id — LMS, CMS & Education Platform",
+    title: "Educourse.id — LMS & CMS",
     link: "https://educourse.id",
     thumbnail: educourseThumb,
     description:
-      "Platform edukasi digital LMS dan CMS yang dibangun dengan React.js, Next.js, TypeScript, dan Django untuk manajemen konten admin, alur pembelajaran interaktif, serta peningkatan engagement pengguna.",
+      "Platform edukasi digital LMS dan CMS berbasis Next.js, TypeScript, dan Django untuk alur belajar interaktif dan manajemen konten.",
   },
   {
-    title: "iPusnas iLibrary — National Digital Library System",
+    title: "iPusnas — National Digital Library",
     link: "https://ipusnas2.perpusnas.go.id",
     thumbnail: ipusnasThumb,
     description:
-      "Platform perpustakaan digital milik Perpustakaan Nasional Republik Indonesia (2M+ pengguna aktif) yang dikembangkan menggunakan React.js, Next.js, TypeScript, dan GraphQL dengan optimasi performa 20–30% serta caching untuk jaringan berkecepatan rendah.",
+      "Perpustakaan digital Perpusnas RI (2M+ pengguna aktif) dengan optimasi performa 20–30% melalui GraphQL dan low-bandwidth caching.",
   },
 ];
 
@@ -296,10 +295,10 @@ function Hero() {
 
 function Skills() {
   return (
-    <section id="skills" className="bg-gray-900 py-24">
+    <section id="skills" className="bg-gray-900 py-20">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Technical Skills" />
-        <div className="grid sm:grid-cols-2 gap-6 mt-12">
+        <div className="grid sm:grid-cols-2 gap-5 mt-10">
           {Object.entries(SKILLS).map(([category, items]) => (
             <div
               key={category}
@@ -328,13 +327,13 @@ function Skills() {
 
 function Experience() {
   return (
-    <section id="experience" className="bg-gray-950 py-24">
+    <section id="experience" className="bg-gray-950 py-20">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Professional Experience" />
-        <div className="mt-12 relative">
+        <div className="mt-10 relative">
           {/* vertical line */}
           <div className="absolute left-4 top-2 bottom-2 w-px bg-gray-800 hidden sm:block" />
-          <div className="flex flex-col gap-10">
+          <div className="flex flex-col gap-7">
             {EXPERIENCES.map((exp) => (
               <div key={exp.company} className="sm:pl-12 relative">
                 {/* dot */}
@@ -376,46 +375,23 @@ function Experience() {
 
 function Portfolio() {
   return (
-    <section id="portfolio" className="bg-gray-900 py-24">
+    <section id="portfolio" className="bg-gray-900 py-20">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Portfolio" />
-        <div className="mt-12 grid sm:grid-cols-2 gap-6">
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {PROJECTS.map((project) => (
             <article
               key={project.title}
-              className="group flex flex-col bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 hover:-translate-y-1 transition-all duration-300"
+              className="group flex flex-col bg-gray-950 border border-gray-800 rounded-2xl p-5 hover:border-indigo-700 hover:-translate-y-1 transition-all duration-300"
             >
               <div className="overflow-hidden rounded-xl border border-gray-800">
-                {project.thumbnail ? (
-                  <img
-                    src={project.thumbnail}
-                    alt={`${project.title} thumbnail`}
-                    className="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                ) : (
-                  <div className="w-full h-44 bg-gray-900 p-5 flex flex-col justify-between transition-transform duration-500 group-hover:scale-[1.02]">
-                    <div>
-                      <p className="text-white font-bold text-lg tracking-tight">
-                        Lezza.id
-                      </p>
-                      <span className="text-gray-400 font-mono text-xs uppercase tracking-widest">
-                        {project.category}
-                      </span>
-                    </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {project.tags?.map((tag) => (
-                        <span
-                          key={tag}
-                          className="bg-gray-950 border border-gray-800 text-gray-400 text-xs px-2.5 py-1 rounded-full"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
+                <img
+                  src={project.thumbnail}
+                  alt={`${project.title} thumbnail`}
+                  className="w-full h-36 object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
-              <h3 className="mt-4 text-white font-bold text-lg leading-snug">
+              <h3 className="mt-3.5 text-white font-bold text-base leading-snug">
                 {project.title}
               </h3>
               {project.link ? (
@@ -423,16 +399,16 @@ function Portfolio() {
                   href={project.link}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex mt-3 text-indigo-400 hover:text-indigo-300 text-sm font-medium transition-colors"
+                  className="inline-flex mt-1.5 text-indigo-400 hover:text-indigo-300 text-xs font-medium transition-colors"
                 >
                   {project.link.replace("https://", "")}
                 </a>
               ) : (
-                <p className="inline-flex mt-3 text-gray-500 text-sm font-medium">
+                <p className="inline-flex mt-1.5 text-gray-500 text-xs font-medium">
                   Link available on request
                 </p>
               )}
-              <p className="mt-4 text-gray-400 text-sm leading-relaxed">
+              <p className="mt-2.5 text-gray-400 text-xs sm:text-sm leading-relaxed">
                 {project.description}
               </p>
             </article>
@@ -445,10 +421,10 @@ function Portfolio() {
 
 function Education() {
   return (
-    <section id="education" className="bg-gray-900 py-24">
+    <section id="education" className="bg-gray-900 py-20">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Education & Certifications" />
-        <div className="mt-12 grid sm:grid-cols-2 gap-6">
+        <div className="mt-10 grid sm:grid-cols-2 gap-5">
           <div className="bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
             <p className="text-indigo-400 font-mono text-xs uppercase tracking-widest mb-2">
               Degree
