@@ -4,6 +4,8 @@ import educourseThumb from "./assets/educourse.png";
 import erpkitaThumb from "./assets/erpkita .png";
 import gizihubThumb from "./assets/gizihub.png";
 import ipusnasThumb from "./assets/ipusnas.png";
+import jhlThumb from "./assets/jhl.png";
+import talentThumb from "./assets/talent.png";
 import trijayaThumb from "./assets/trijaya .png";
 
 const NAV_LINKS = ["About", "Skills", "Experience", "Portfolio", "Education"];
@@ -129,21 +131,17 @@ const PROJECTS = [
   },
   {
     title: "Vylera Talent AI — HRIS Platform",
-    category: "AI-Assisted HRIS • Vylera Labs",
-    tags: ["Next.js", "TypeScript", "Gemini AI", "GCP", "RBAC"],
     link: null,
-    thumbnail: null,
+    thumbnail: talentThumb,
     description:
       "Arsitektur end-to-end platform HRIS berbasis AI menggunakan Next.js, TypeScript, Gemini AI, dan GCP dengan alur kerja HR berbantuan AI, pelacakan absensi otomatis, serta kontrol akses granular (RBAC) untuk empat peran pengguna.",
   },
   {
-    title: "Signaja & JHL Collections — Digital Signature & Booking CMS",
-    category: "e-Meterai & Hospitality • Vylera Labs",
-    tags: ["Next.js", "GCP", "Tilaka.id e-Meterai", "CMS"],
+    title: "JHL Collection — Hotel Booking & CMS Platform",
     link: "https://jhlcollections.com",
-    thumbnail: null,
+    thumbnail: jhlThumb,
     description:
-      "Pemeliharaan dan pengembangan platform tanda tangan digital serta e-Meterai Signaja yang terintegrasi dengan Tilaka.id, serta platform pemesanan hotel dan portal CMS JHL Collections di Google Cloud Platform (GCP).",
+      "Pemeliharaan dan pengembangan platform pemesanan hotel serta portal CMS JHL Collection di Google Cloud Platform (GCP) untuk menghadirkan pengalaman booking yang responsif dan manajemen konten yang terstruktur.",
   },
   {
     title: "ERPKita — Integrated Multi-Tenant ERP Platform",
@@ -277,8 +275,8 @@ function Hero() {
           {[
             { value: "4", label: "Years Experience" },
             { value: "2M+", label: "Users Impacted" },
-            { value: "ERP/HRIS", label: "Systems Built" },
-            { value: "AI & SaaS", label: "Platforms Shipped" },
+            { value: "ERP", label: "HRIS & DMS Built" },
+            { value: "SaaS", label: "AI & Web Apps" },
           ].map(({ value, label }) => (
             <div
               key={label}
@@ -385,7 +383,7 @@ function Portfolio() {
           {PROJECTS.map((project) => (
             <article
               key={project.title}
-              className="group bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 hover:-translate-y-1 transition-all duration-300"
+              className="group flex flex-col bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 hover:-translate-y-1 transition-all duration-300"
             >
               <div className="overflow-hidden rounded-xl border border-gray-800">
                 {project.thumbnail ? (
@@ -395,15 +393,20 @@ function Portfolio() {
                     className="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 ) : (
-                  <div className="w-full h-44 bg-gradient-to-br from-indigo-950/80 via-gray-900 to-gray-950 p-5 flex flex-col justify-between transition-transform duration-500 group-hover:scale-[1.02]">
-                    <span className="text-indigo-400 font-mono text-xs uppercase tracking-widest">
-                      {project.category}
-                    </span>
-                    <div className="flex flex-wrap gap-2">
+                  <div className="w-full h-44 bg-gray-900 p-5 flex flex-col justify-between transition-transform duration-500 group-hover:scale-[1.02]">
+                    <div>
+                      <p className="text-white font-bold text-lg tracking-tight">
+                        Lezza.id
+                      </p>
+                      <span className="text-gray-400 font-mono text-xs uppercase tracking-widest">
+                        {project.category}
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
                       {project.tags?.map((tag) => (
                         <span
                           key={tag}
-                          className="bg-gray-800/90 border border-gray-700 text-gray-300 text-xs px-2.5 py-1 rounded-full"
+                          className="bg-gray-950 border border-gray-800 text-gray-400 text-xs px-2.5 py-1 rounded-full"
                         >
                           {tag}
                         </span>
@@ -442,11 +445,11 @@ function Portfolio() {
 
 function Education() {
   return (
-    <section id="education" className="bg-gray-950 py-24">
+    <section id="education" className="bg-gray-900 py-24">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading title="Education & Certifications" />
         <div className="mt-12 grid sm:grid-cols-2 gap-6">
-          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
+          <div className="bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
             <p className="text-indigo-400 font-mono text-xs uppercase tracking-widest mb-2">
               Degree
             </p>
@@ -458,7 +461,7 @@ function Education() {
             </p>
             <p className="text-gray-600 text-xs mt-1 font-mono">2020 – 2025</p>
           </div>
-          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
+          <div className="bg-gray-950 border border-gray-800 rounded-2xl p-6 hover:border-indigo-700 transition-colors">
             <p className="text-indigo-400 font-mono text-xs uppercase tracking-widest mb-3">
               Certifications
             </p>
