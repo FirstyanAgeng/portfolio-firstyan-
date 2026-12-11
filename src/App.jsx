@@ -285,7 +285,7 @@ function Reveal({ children, className = "", delayMs = 0 }) {
           observer.unobserve(el);
         }
       },
-      { threshold: 0.14 }
+      { threshold: 0.14 },
     );
 
     observer.observe(el);
@@ -397,12 +397,11 @@ function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
-            Full Stack Engineer · Frontend-Focused
+            Full Stack Engineer
           </span>
 
           <h1 className="mt-7 max-w-4xl text-5xl font-black leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Firstyan Ageng{" "}
-            <span className="text-neutral-400">Maulana</span>
+            Firstyan Ageng <span className="text-neutral-400">Maulana</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-300 sm:text-xl">
