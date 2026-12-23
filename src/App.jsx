@@ -692,7 +692,7 @@ function Education() {
           <Reveal delayMs={80}>
             <article className="panel panel-interactive h-full p-6">
               <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">
-                Certifications
+                CV &amp; Certifications
               </p>
               <ul className="mt-4 space-y-3">
                 {CERTS.map((cert) => (
@@ -711,7 +711,7 @@ function Education() {
                 rel="noreferrer"
                 className="mt-6 inline-flex border border-white bg-white px-5 py-3 text-sm font-black text-black transition-all hover:-translate-y-0.5 hover:bg-black hover:text-white"
               >
-                View Certificates
+                CV &amp; Certificate
               </a>
             </article>
           </Reveal>
