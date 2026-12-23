@@ -243,6 +243,7 @@ const PROJECTS = [
 ];
 
 const CERTS = [
+  "Red Hat System Administration I (RH124) – Red Hat Enterprise Linux",
   "Full Stack Engineer Certification – Educourse, 2024",
   "Certified Web Development – Infinite Learning, 2023",
 ];
@@ -695,6 +696,16 @@ function Education() {
                 CV &amp; Certifications
               </p>
               <ul className="mt-4 space-y-3">
+                <li className="flex gap-3 text-sm leading-7 text-neutral-300">
+                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-emerald-400" />
+                  <a
+                    href={cvPdf}
+                    download="CV Firstyan Ageng Maulana.pdf"
+                    className="transition-colors hover:text-emerald-300 hover:underline"
+                  >
+                    Curriculum Vitae (CV) – Firstyan Ageng Maulana (PDF)
+                  </a>
+                </li>
                 {CERTS.map((cert) => (
                   <li
                     key={cert}
@@ -705,14 +716,23 @@ function Education() {
                   </li>
                 ))}
               </ul>
-              <a
-                href={CERTS_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-6 inline-flex border border-white bg-white px-5 py-3 text-sm font-black text-black transition-all hover:-translate-y-0.5 hover:bg-black hover:text-white"
-              >
-                CV &amp; Certificate
-              </a>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href={cvPdf}
+                  download="CV Firstyan Ageng Maulana.pdf"
+                  className="inline-flex border border-emerald-400/40 bg-emerald-400/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition-all hover:-translate-y-0.5 hover:border-emerald-400 hover:bg-emerald-400 hover:text-black"
+                >
+                  Download CV
+                </a>
+                <a
+                  href={CERTS_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex border border-white bg-white px-5 py-3 text-sm font-black text-black transition-all hover:-translate-y-0.5 hover:bg-black hover:text-white"
+                >
+                  CV &amp; Certificate
+                </a>
+              </div>
             </article>
           </Reveal>
         </div>
