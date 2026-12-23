@@ -9,7 +9,7 @@ import jhlThumb from "./assets/jhl.png";
 import lezzaThumb from "./assets/lezza.id.png";
 import talentThumb from "./assets/talent.png";
 import trijayaThumb from "./assets/trijaya .png";
-import cvPdf from "./CV-Firstyan Ageng-Maulana.pdf";
+import cvPdf from "./CV-Firstyan-Ageng.pdf";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
